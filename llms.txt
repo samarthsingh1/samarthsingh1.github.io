@@ -1,0 +1,20 @@
+# Samarth Singh
+
+> Software engineer at Intuit. Previously 4+ years as a data scientist and data engineer (Mu Sigma for Walmart USA and Mars USA; AARP). M.S. in Data Science, University of Maryland, College Park (2026).
+
+## Pages
+
+- [Portfolio](https://samarthsingh1.github.io/): experience, projects, skills, education and contact.
+
+## Projects
+
+- [Deep-Agent AI for Food Bank Operations](https://github.com/samarthsingh1/Capital_One_Food_Bank_Agentic_AI): real-time ticket pipeline with FastAPI, Kafka, ClickHouse, an LLM agent and Streamlit.
+- [Conrad, a RAG Legal Assistant](https://github.com/samarthsingh1/conrad_law_llm_chatbot): contract Q&A over the CUAD dataset with LangChain, FAISS and Groq.
+- [Real-Time F1 Commentary](https://github.com/samarthsingh1/f1-commentary): Bitcamp 2025 team project turning OpenF1 telemetry into commentary with Gemini.
+- [Consumer Complaint Resolution Prediction](https://github.com/samarthsingh1/consumer_complaint_resolution_prediction): CFPB complaint classification; Random Forest 0.89 ROC-AUC.
+- [Loan Application Classification](https://github.com/samarthsingh1/loan-application-classification): LDA, Decision Tree, kNN and SVM compared; LDA 91% accuracy.
+
+## Contact
+
+- [GitHub](https://github.com/samarthsingh1)
+- [LinkedIn](https://www.linkedin.com/in/samarth-singh-1776a1162/)
